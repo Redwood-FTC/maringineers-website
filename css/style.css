@@ -550,3 +550,20 @@ form .button {
     display: inline-block;
     padding: 0.7rem 0.6rem;
 }
+
+/* ---------- Short, wide windows ---------- */
+
+@media (max-height: 600px) and (min-width: 821px) {
+    .hero h1 {
+        font-size: min(15vw, 17vh);
+    }
+
+    .hero-copy p {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .hero-video {
+        height: 70vh;
+    }
+}
