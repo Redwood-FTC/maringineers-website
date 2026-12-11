@@ -414,3 +414,55 @@ a {
     border-left: 6px solid var(--tape);
     font-size: 1.25rem;
 }
+
+/* ---------- Members ---------- */
+
+.members {
+    background: var(--tape);
+    color: var(--ink);
+    padding: 7rem 0;
+}
+
+.quotes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3.5rem 4rem;
+}
+
+.quote {
+    margin: 0;
+}
+
+.quote blockquote {
+    margin: 0 0 1.25rem;
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
+
+.quote figcaption {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    font-weight: 700;
+}
+
+.quote figcaption img,
+.initial {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.initial {
+    display: grid;
+    place-items: center;
+    background: var(--purple);
+    color: var(--tape);
+    font-size: 1.5rem;
+}
+
+.quote-alum {
+    grid-column: 1 / -1;
+    max-width: 44rem;
+}
