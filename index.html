@@ -3,25 +3,256 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maringineers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Maringineers | Student robotics team</title>
+    <meta name="description"
+        content="Maringineers is a student robotics team. We build a robot from metal, plastic and code in room 302 and compete with it every year. Come build with us.">
+    <meta name="theme-color" content="#17191b">
+
+    <!-- One font family: a narrow width for headlines, a normal width for text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <!-- Topbar, buttons for Home, About, Contact, etc -->
-    <nav>
-        <ul>
-            <li><a href="#index">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-    <h1>Welcome to Maringineers</h1>
+    <!-- ============ Top bar ============ -->
+    <header class="bar">
+        <a class="wordmark" href="#top" aria-label="Maringineers, back to top">
+            <span class="wordmark-ball" aria-hidden="true"></span>
+            Maringineers
+        </a>
+        <nav class="bar-nav" aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#work">What we do</a>
+            <a href="#members">Members</a>
+            <a class="bar-join" href="#join">Join the team</a>
+        </nav>
+    </header>
 
-    <!-- Footer Section -->
-    <footer>
-        <p>&copy; 2026 Maringineers. All rights reserved.</p>
+    <main>
+        <!-- ============ Hero (pinned while the pebble grows) ============ -->
+        <section class="hero" id="top">
+            <!-- Layers, bottom to top: the balls, the growing green pebble, then the text. -->
+            <div class="pile" aria-hidden="true">
+                <span class="ball" style="--size: 13vmin; --x: 31%; --color: var(--purple)"></span>
+                <span class="ball" style="--size: 10vmin; --x: 40%; --color: var(--green)"></span>
+                <span class="ball" style="--size: 12vmin; --x: 60%; --color: var(--purple)"></span>
+                <span class="ball" style="--size: 15vmin; --x: 68%; --color: var(--green)"></span>
+                <span class="ball" style="--size: 9vmin;  --x: 76%; --color: var(--purple)"></span>
+            </div>
+
+            <!-- main.js clips this to a circle and grows it until it covers the screen. -->
+            <div class="pebble" aria-hidden="true"></div>
+
+            <div class="hero-copy">
+                <h1>We build<br>robots.</h1>
+                <p>Maringineers is a student robotics team. We meet in room 302, build a robot from metal, plastic
+                    and code, and compete with it every year.</p>
+                <a class="button" href="#join">Join the team</a>
+            </div>
+
+            <figure class="hero-video">
+                <video autoplay muted loop playsinline preload="metadata" poster="video/poster.jpg"
+                    aria-label="Team members fixing a robot, then robots driving on the competition field">
+                    <source src="video/showcase.mp4" type="video/mp4">
+                </video>
+            </figure>
+        </section>
+
+        <!-- ============ About (green, the same colour the pebble ends on) ============ -->
+        <section class="about" id="about">
+            <div class="wrap about-grid">
+                <h2 class="display">Engineers<br>at heart.</h2>
+                <div class="about-text">
+                    <p class="lead">We want to inspire the next generation of engineers and roboticists through
+                        hands-on learning and competition.</p>
+                    <p>We build robots that mix engineering with teamwork, and we grow each student's interest in
+                        robotics, coding and engineering. Two groups work side by side: the engineers who build
+                        the robot and the programmers who make it move.</p>
+                    <p>Along the way you learn skills you can use anywhere in tech, in a real workshop and not a
+                        sanitized classroom.</p>
+                </div>
+                <figure class="about-photo">
+                    <img src="images/team.jpg" width="379" height="356"
+                        alt="Eight team members standing in front of a tiled mural, holding their robot">
+                </figure>
+            </div>
+        </section>
+
+        <!-- ============ What we do ============ -->
+        <section class="work" id="work">
+            <div class="wrap">
+                <h2 class="display">What we do</h2>
+
+                <article class="job">
+                    <img src="images/workshop.jpg" width="642" height="400" loading="lazy"
+                        alt="A robot with a tall lift next to a goal in the workshop">
+                    <div>
+                        <h3>Build in the workshop</h3>
+                        <p>Room 302 is where it happens. You get the tools and the know-how to build and program
+                            your own projects, and learning stays practical.</p>
+                    </div>
+                </article>
+
+                <article class="job job-flip">
+                    <img src="images/competition.jpg" width="642" height="400" loading="lazy"
+                        alt="Robots playing on a competition field while a crowd watches">
+                    <div>
+                        <h3>Compete every year</h3>
+                        <p>Each year we take our robot to a robotics competition. You show your skills, and you
+                            learn a lot from playing against other teams.</p>
+                    </div>
+                </article>
+
+                <article class="job">
+                    <img src="images/practice.jpg" width="408" height="333" loading="lazy"
+                        alt="A small robot on a practice mat surrounded by purple and green balls">
+                    <div>
+                        <h3>Learn the tools of the trade</h3>
+                        <p>Spend a year working with metal, plastic and code, and come out able to use all three.</p>
+                    </div>
+                </article>
+
+                <article class="job job-flip">
+                    <img src="images/mentorship.jpg" width="644" height="400" loading="lazy"
+                        alt="A handwritten team planning sheet listing drivetrain, programming and budget">
+                    <div>
+                        <h3>Lead the way for others</h3>
+                        <p>Our mentorship program pairs students with younger students, so you can pass on what you
+                            know and help them find their path in technology.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- A strip of frames from our showcase video -->
+            <div class="strip" aria-label="Moments from the workshop and competition field">
+                <figure><img src="images/fixing.jpg" width="720" height="1280" loading="lazy"
+                        alt="Two members kneeling on the floor, fixing a robot"><figcaption>Fixing it, again.
+                    </figcaption></figure>
+                <figure><img src="images/field.jpg" width="720" height="1280" loading="lazy"
+                        alt="Two robots facing off on the field"><figcaption>Match time.</figcaption></figure>
+                <figure><img src="images/chute.jpg" width="720" height="1280" loading="lazy"
+                        alt="A green ball rolling down a metal chute"><figcaption>Green ball, going down.
+                    </figcaption></figure>
+                <figure><img src="images/pizza.jpg" width="720" height="1280" loading="lazy"
+                        alt="A round table covered in empty pizza boxes"><figcaption>Meetings also look like this.
+                    </figcaption></figure>
+            </div>
+        </section>
+
+        <!-- ============ Why join ============ -->
+        <section class="why">
+            <div class="wrap why-grid">
+                <h2 class="display">Why join?</h2>
+                <ul>
+                    <li><strong>You build a robot.</strong> A hopefully working one. You might even get to be its
+                        driver.</li>
+                    <li><strong>You learn skills with a wide reach.</strong> Building a robot teaches things you
+                        will use across science, technology, engineering and math.</li>
+                    <li><strong>It's fun.</strong> We handle equipment carefully, and we still joke around.
+                        Every member reports 100% enjoyment at meetings. Data provided by Alec S. (100%
+                        reliable).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============ Members ============ -->
+        <section class="members" id="members">
+            <div class="wrap">
+                <h2 class="display">In their words</h2>
+                <div class="quotes">
+                    <figure class="quote">
+                        <blockquote>Robotics has helped me find a passion in life, and leading a team has been a
+                            great chance to grow as a collaborator and engineer. Plus, building stuff is fun!
+                        </blockquote>
+                        <figcaption><img src="images/brandon.jpg" width="124" height="167" loading="lazy"
+                                alt="">Brandon Neuman</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote>Robotics has helped me with designing and building, and as a leader on the team
+                            it has helped me develop my leadership and teamwork.</blockquote>
+                        <figcaption><img src="images/reed.png" width="124" height="162" loading="lazy"
+                                alt="">Reed Oberbauer</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote>Robotics lets me build valuable teamwork, engineering and programming skills,
+                            and it's a great learning and bonding experience!</blockquote>
+                        <figcaption><span class="initial" aria-hidden="true">M</span>Milo Lee</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote>Every broken part on this team turned into something I learned. It's the best
+                            group of people to build, fix and figure things out with.</blockquote>
+                        <figcaption><span class="initial" aria-hidden="true">A</span>Ayansh Singh</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote>Designing and building a robot with this amazing group of people has taught me
+                            communication and leadership skills that help in school and in life. Plus, I get to
+                            drive the robot!</blockquote>
+                        <figcaption><img src="images/alec.png" width="124" height="167" loading="lazy"
+                                alt="">Alec Saldivar</figcaption>
+                    </figure>
+                    <figure class="quote quote-alum">
+                        <blockquote>Contributing to a robotics team taught me the fundamentals of math and the
+                            engineering design process, plus soft skills like leadership and constructive
+                            competition. It prepared me incredibly well for a future career.</blockquote>
+                        <figcaption><img src="images/rohan.png" width="124" height="126" loading="lazy"
+                                alt="">Rohan Nagashetti, alumnus</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ Join ============ -->
+        <section class="join" id="join">
+            <div class="wrap join-grid">
+                <div>
+                    <h2 class="display">Become a<br>Maringineer.</h2>
+                    <p>Tell us a little about you and why you want to build robots with us. We'll get back to you.
+                    </p>
+                </div>
+
+                <!-- Sent to Formspree, the same form service the previous site used. -->
+                <form id="join-form" action="https://formspree.io/f/meewbnzy" method="post">
+                    <!-- Field names (Name, email, school-and-grade, message) match the previous site's form,
+                         so submissions arrive in the same format. -->
+                    <label for="name">Name</label>
+                    <input id="name" name="Name" type="text" autocomplete="name" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+
+                    <label for="school">What school do you go to, and in what grade?</label>
+                    <input id="school" name="school-and-grade" type="text">
+
+                    <label for="why">Why do you want to join the Maringineers?</label>
+                    <textarea id="why" name="message" rows="4" required></textarea>
+
+                    <button class="button" type="submit">Send application</button>
+                    <p class="form-status" id="form-status" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-row">
+            <p>&copy; 2026 Maringineers</p>
+            <nav aria-label="Social media">
+                <a href="https://www.youtube.com/@maringineer" target="_blank" rel="noopener">YouTube</a>
+                <a href="https://www.tiktok.com/@maringineers" target="_blank" rel="noopener">TikTok</a>
+                <a href="https://www.instagram.com/maringineers/" target="_blank" rel="noopener">Instagram</a>
+            </nav>
+        </div>
     </footer>
+
+    <script src="vendor/gsap.min.js"></script>
+    <script src="vendor/ScrollTrigger.min.js"></script>
+    <script src="vendor/lenis.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>
