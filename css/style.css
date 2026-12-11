@@ -1,0 +1,165 @@
+/* ==========================================================
+   Maringineers
+   Colors come from the competition field: dark foam mat,
+   white tape, and the purple and green game balls.
+   ========================================================== */
+
+:root {
+    --mat: #17191b;       /* dark foam floor mat */
+    --mat-light: #212427;
+    --tape: #f3efe4;      /* white field tape */
+    --purple: #7b4dd6;    /* game ball */
+    --green: #46c67a;     /* game ball */
+    --red: #e5392d;       /* alliance tape */
+    --blue: #2f5fe0;      /* alliance tape */
+    --ink: #0e1712;       /* text on light backgrounds */
+
+    --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --page-width: 1180px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: auto;
+    -webkit-text-size-adjust: 100%; /* stop phones from resizing text on rotate */
+}
+
+body {
+    margin: 0;
+    background: var(--mat);
+    color: var(--tape);
+    font-family: var(--font);
+    font-size: 1.125rem;
+    line-height: 1.55;
+}
+
+img,
+video {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid var(--tape);
+    outline-offset: 3px;
+}
+
+/* ---------- Shared pieces ---------- */
+
+.wrap {
+    width: min(var(--page-width), 100% - 3rem);
+    margin-inline: auto;
+}
+
+/* Headlines: the narrowest, heaviest cut of the font. */
+.display {
+    margin: 0 0 1.5rem;
+    font-size: clamp(3.2rem, 9vw, 7.5rem);
+    font-weight: 900;
+    font-stretch: 62%;
+    line-height: 0.88;
+    letter-spacing: -0.01em;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.8rem 1.6rem;
+    background: var(--tape);
+    color: var(--ink);
+    border: 0;
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.button:hover {
+    background: #fff;
+    transform: translateY(-2px);
+}
+
+/* A wiffle ball: a color with a pattern of holes on top. */
+.ball,
+.wordmark-ball {
+    background-color: var(--color, var(--green));
+    background-image: radial-gradient(circle, rgba(0, 0, 0, 0.28) 0 22%, transparent 25%);
+    background-size: 34% 34%;
+    border-radius: 50%;
+}
+
+/* ---------- Top bar ---------- */
+
+.bar {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* env(safe-area-...) keeps the bar clear of a phone's notch */
+    padding: max(0.75rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) 0.75rem max(1rem, env(safe-area-inset-left));
+    color: var(--tape);
+    pointer-events: none; /* only the two pills below catch clicks */
+}
+
+/* Dark pills keep the bar readable on every section color. */
+.wordmark,
+.bar-nav {
+    pointer-events: auto;
+    background: rgba(23, 25, 27, 0.88);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border-radius: 999px;
+}
+
+.wordmark {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.4rem 1rem 0.4rem 0.8rem;
+    font-size: 1.4rem;
+    font-weight: 800;
+    font-stretch: 75%;
+    text-decoration: none;
+}
+
+.wordmark-ball {
+    --color: var(--green);
+    width: 1.3rem;
+    height: 1.3rem;
+}
+
+.bar-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0.4rem 0.5rem 0.4rem 1.5rem;
+    font-weight: 600;
+}
+
+.bar-nav a {
+    text-decoration: none;
+}
+
+.bar-nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.bar-join {
+    padding: 0.35rem 1rem;
+    background: var(--green);
+    color: var(--ink);
+    border-radius: 999px;
+}
