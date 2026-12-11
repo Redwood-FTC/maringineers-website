@@ -36,6 +36,18 @@
     <main>
         <!-- ============ Hero (pinned while the pebble grows) ============ -->
         <section class="hero" id="top">
+            <!-- Layers, bottom to top: the balls, the growing green pebble, then the text. -->
+            <div class="pile" aria-hidden="true">
+                <span class="ball" style="--size: 13vmin; --x: 31%; --color: var(--purple)"></span>
+                <span class="ball" style="--size: 10vmin; --x: 40%; --color: var(--green)"></span>
+                <span class="ball" style="--size: 12vmin; --x: 60%; --color: var(--purple)"></span>
+                <span class="ball" style="--size: 15vmin; --x: 68%; --color: var(--green)"></span>
+                <span class="ball" style="--size: 9vmin;  --x: 76%; --color: var(--purple)"></span>
+            </div>
+
+            <!-- main.js clips this to a circle and grows it until it covers the screen. -->
+            <div class="pebble" aria-hidden="true"></div>
+
             <div class="hero-copy">
                 <h1>We build<br>robots.</h1>
                 <p>Maringineers is a student robotics team. We meet in room 302, build a robot from metal, plastic
