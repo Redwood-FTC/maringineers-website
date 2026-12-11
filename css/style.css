@@ -262,3 +262,50 @@ a {
     background-size: 46px 46px;
     opacity: var(--holes, 1);
 }
+
+/* ---------- About ---------- */
+
+.about {
+    background: var(--green);
+    color: var(--ink);
+    padding: 6rem 0 8rem;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem 4rem;
+    align-items: start;
+}
+
+.about-grid .display {
+    grid-column: 1 / -1;
+    font-size: clamp(4rem, 13vw, 11rem);
+}
+
+.about-text {
+    max-width: 34rem;
+}
+
+.about-text .lead {
+    margin-top: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    font-stretch: 85%;
+    line-height: 1.25;
+}
+
+.about-photo {
+    margin: 0;
+    justify-self: end;
+    max-width: 30rem;
+    transform: rotate(2deg);
+    border: 0.6rem solid var(--tape);
+    border-radius: 0.25rem;
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.25);
+}
+
+.about-photo img {
+    width: 100%;
+    height: auto;
+}
