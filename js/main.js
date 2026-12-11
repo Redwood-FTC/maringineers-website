@@ -115,3 +115,34 @@ if (prefersReducedMotion && video) {
     video.pause();
 }
 
+// ---------- Join form ----------
+// First try to send the form in the background so the visitor stays on the page.
+// If that doesn't work, send it the normal way (the same as the previous site did),
+// which opens the form service's own page in a new tab.
+const form = document.getElementById("join-form");
+const status = document.getElementById("form-status");
+
+form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    status.textContent = "Sending...";
+
+    try {
+        const response = await fetch(form.action, {
+            method: "POST",
+            body: new FormData(form),
+            headers: { Accept: "application/json" },
+        });
+
+        if (response.ok) {
+            form.reset();
+            status.textContent = "Sent. We'll be in touch soon.";
+            return;
+        }
+    } catch (error) {
+        // Fall through to the normal form submit below.
+    }
+
+    status.textContent = "Opening the form in a new tab to finish sending...";
+    form.target = "_blank";
+    form.submit(); // form.submit() skips this handler, so it can't loop
+});
