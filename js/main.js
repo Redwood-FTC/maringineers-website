@@ -27,8 +27,11 @@ if (!prefersReducedMotion) {
     // Make the in-page links (About, Join...) glide too.
     document.querySelectorAll('a[href^="#"]').forEach((link) => {
         link.addEventListener("click", (event) => {
-            const target = document.querySelector(link.getAttribute("href"));
-            if (target) {
+            const hash = link.getAttribute("href");
+            // The hero is pinned while the pebble grows, so scrolling "to the hero"
+            // would stop partway. Going to the top means scroll position 0.
+            const target = hash === "#top" ? 0 : document.querySelector(hash);
+            if (target !== null) {
                 event.preventDefault();
                 lenis.scrollTo(target);
             }
