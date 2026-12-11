@@ -567,3 +567,93 @@ form .button {
         height: 70vh;
     }
 }
+
+/* ---------- Tablet and phone ---------- */
+
+@media (max-width: 820px) {
+    .bar-nav a:not(.bar-join) {
+        display: none;
+    }
+
+    /* Only the Join button is left, so it doesn't need its own pill. */
+    .bar-nav {
+        padding: 0;
+        background: none;
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        align-items: end;
+        padding-bottom: 8rem;
+    }
+
+    .hero-video {
+        position: absolute;
+        top: 5rem;
+        right: 1.75rem;
+        height: 30vh;
+        box-shadow: -6px 6px 0 var(--red), -12px 12px 0 var(--blue);
+    }
+
+    .hero-copy {
+        padding-left: 0;
+    }
+
+
+    .about-grid,
+    .why-grid,
+    .join-grid,
+    .quotes {
+        grid-template-columns: 1fr;
+    }
+
+    .about-photo {
+        justify-self: start;
+    }
+
+    .job,
+    .job-flip {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .job-flip img {
+        order: 0;
+    }
+
+    .strip {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ---------- Phone held sideways ---------- */
+
+@media (max-height: 520px) and (max-width: 920px) {
+    .hero {
+        grid-template-columns: 1.4fr 0.6fr;
+        padding: 4.2rem 1.25rem 2.75rem;
+    }
+
+    .hero h1 {
+        font-size: min(14vw, 18vh);
+    }
+
+    .hero-copy p {
+        font-size: 0.95rem;
+        line-height: 1.35;
+        margin-bottom: 0.75rem;
+    }
+
+    .hero-video {
+        position: relative;
+        top: auto;
+        right: auto;
+        height: 66vh;
+    }
+
+    .button {
+        padding: 0.55rem 1.2rem;
+    }
+}

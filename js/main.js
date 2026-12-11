@@ -10,6 +10,10 @@
 
 gsap.registerPlugin(ScrollTrigger);
 
+// On phones the browser's address bar slides away as you scroll, which changes
+// the screen height. Without this, the pinned hero would jump when that happens.
+ScrollTrigger.config({ ignoreMobileResize: true });
+
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // ---------- Smooth scrolling ----------
