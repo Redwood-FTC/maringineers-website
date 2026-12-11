@@ -386,3 +386,31 @@ a {
     font-size: 0.95rem;
     color: rgba(243, 239, 228, 0.7);
 }
+
+/* ---------- Why join ---------- */
+
+.why {
+    background: var(--purple);
+    padding: 6rem 0;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.why ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 1.75rem;
+}
+
+.why li {
+    padding-left: 1.5rem;
+    border-left: 6px solid var(--tape);
+    font-size: 1.25rem;
+}
